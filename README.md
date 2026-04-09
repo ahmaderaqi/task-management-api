@@ -362,11 +362,4 @@ Why this helps:
 - Deleting a project also deletes its related tasks.
 - Pagination is implemented on the task filtering endpoint.
 
-## Optional Next Improvements
-If you want to extend the system further, strong next steps would be:
-- activity/audit log collection
-- refresh tokens
-- role-based permissions inside projects
-- automated tests with pytest
-- request logging and rate limiting
-- Swagger UI route for interactive docs
+
